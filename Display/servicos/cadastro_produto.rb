@@ -1,4 +1,4 @@
-def cadastro_produto(produtos)
+def cadastro_produto
     mensagem("Iniciando cadastro de produto...", true, true, 0.5)
     mensagem("Digite o nome do produto:", false, false )
     nome = gets.to_s.chomp
@@ -16,14 +16,18 @@ def cadastro_produto(produtos)
     quantidade_estoque = gets.to_i
     limpar_tela()
 
-    produtos << {
-        ID: Time.now.to_i, # Gerar um ID único com base no timestamp
-        nome: nome,
-        descricao: descricao,
-        preco: preco,
-        quantidade: quantidade_estoque
-    }
+    id = Time.now.to_i # Gerar um ID único com base no timestamp
+
+    p = Produto.new({
+        "ID" => id,
+        "nome"=> nome,
+        "descricao"=> descricao,
+        "preco"=>preco,
+        "quantidade"=> quantidade_estoque
+    })
     
+    ProdutoServico.adicionar(p)
+
     mensagem_verde("Produto '#{nome}' cadastrado com sucesso!", true, true, 3)
     
 end

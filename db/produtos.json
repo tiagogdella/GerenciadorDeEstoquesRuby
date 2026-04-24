@@ -1,0 +1,30 @@
+[
+  {
+    "ID": 1,
+    "nome": "Camiseta",
+    "descricao": "Camiseta de algodão, disponível em várias cores",
+    "preco": 29.99,
+    "quantidade": 80
+  },
+  {
+    "ID": 2,
+    "nome": "Banana",
+    "descricao": "exemplo.",
+    "preco": 57.99,
+    "quantidade": 500
+  },
+  {
+    "ID": 1776971905,
+    "nome": "taigo",
+    "descricao": "um cara bacana teste json",
+    "preco": 100000000.0,
+    "quantidade": 12
+  },
+  {
+    "ID": 1776972750,
+    "nome": "teste",
+    "descricao": "teste",
+    "preco": 1500.0,
+    "quantidade": 4
+  }
+]

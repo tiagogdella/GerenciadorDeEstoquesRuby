@@ -1,4 +1,4 @@
-def iniciar_menu(produtos = [])
+def iniciar_menu
     loop do 
         mensagem_amarelo("========Escolha uma opção:==========", false, false)
         mensagem_azul("1- Cadastro de produtos", false, false)
@@ -10,11 +10,11 @@ def iniciar_menu(produtos = [])
 
         case opcao
         when 1
-            cadastro_produto(produtos)
+            cadastro_produto()
         when 2
-            listar_produtos(produtos)
+            listar_produtos()
         when 3
-            retirar_estoque(produtos)
+            retirar_estoque()
         when 4
             puts "Saindo do programa..."
             break
